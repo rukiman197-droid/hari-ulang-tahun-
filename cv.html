@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Muhammad Hafizh Alfarizi</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: #0f172a; color: #f8fafc; line-height: 1.6; }
+        
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 1.5rem 10%; background-color: #1e293b; }
+        nav .logo { font-size: 1.5rem; font-weight: bold; color: #38bdf8; text-decoration: none; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 2rem; }
+        nav ul li a { color: #cbd5e1; text-decoration: none; font-weight: 500; transition: color 0.3s; }
+        nav ul li a:hover, nav ul li a.active { color: #38bdf8; }
+
+        .container { max-width: 900px; margin: 4rem auto; padding: 0 2rem; }
+        h2 { font-size: 2.2rem; margin-bottom: 2rem; color: #ffffff; border-bottom: 2px solid #334155; padding-bottom: 0.5rem; }
+
+        .cv-section { margin-bottom: 3rem; }
+        .cv-item { background-color: #1e293b; padding: 1.5rem; border-radius: 8px; margin-bottom: 1rem; border: 1px solid #334155; }
+        .cv-meta { display: flex; justify-content: space-between; color: #38bdf8; font-weight: bold; font-size: 0.9rem; margin-bottom: 0.5rem; }
+        .cv-item h3 { color: #ffffff; font-size: 1.3rem; margin-bottom: 0.5rem; }
+
+        .skill-bar { background-color: #334155; height: 10px; border-radius: 5px; overflow: hidden; margin-bottom: 1rem; }
+        .skill-progress { background-color: #38bdf8; height: 100%; }
+        .skill-progress.gold { background-color: #eab308; }
+
+        footer { text-align: center; padding: 2rem; color: #64748b; border-top: 1px solid #1e293b; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">MHA.</a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="manajemen.html">Sistem Waktu</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="cv.html" class="active">Resume</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="cv-section">
+            <h2>Pengalaman Organisasi</h2>
+            <div class="cv-item">
+                <div class="cv-meta"><span>OSIS Sekolah</span> <span>2024 - Sekarang</span></div>
+                <h3>Pengurus Inti Humas</h3>
+                <p>Mengelola komunikasi kepanitiaan makro siswa dan menjembatani aspirasi eksternal.</p>
+            </div>
+            <div class="cv-item">
+                <div class="cv-meta"><span>Tokoh Ormas Daerah</span> <span>2025 - Sekarang</span></div>
+                <h3>Kader Penggerak Sektor Pemuda</h3>
+                <p>Mengatur koordinasi relawan kepemudaan daerah dalam pelaksanaan pengabdian sosial.</p>
+            </div>
+        </div>
+
+        <div class="cv-section">
+            <h2>Kompetensi Utama</h2>
+            <div class="skill-bar"><div class="skill-progress gold" style="width: 95%;"></div></div>
+            <p style="font-size:0.9rem; margin-bottom:1rem;">Logika Sains Analitis Matematika (95%)</p>
+            <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+            <p style="font-size:0.9rem;">Teknis Fisik Tanding Pencak Silat (90%)</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Muhammad Hafizh Alfarizi. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
